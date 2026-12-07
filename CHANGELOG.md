@@ -2,6 +2,12 @@
 
 Every release names the snapshot of the API document it was built from: the date it was fetched from https://docs.pipsocket.com/openapi.json, and the SHA-256 of that file as published.
 
+## 0.1.1 (7 Dec 2026)
+
+### Deprecated
+
+- Pipsocket has rebranded to [Brokersocket](https://brokersocket.com). This package is deprecated; install [`brokersocket`](https://www.npmjs.com/package/brokersocket) (`npm install brokersocket`) instead.
+
 ## 0.1.0 (10 Nov 2026)
 
 API document: fetched 9 Nov 2026, SHA-256 `49150e755dd081e7923f245174a88360561066076f8a89e637b9e91c69d10d75` (unchanged, and checked against the published document on 10 Nov 2026).

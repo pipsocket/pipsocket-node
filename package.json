@@ -1,7 +1,7 @@
 {
   "name": "pipsocket",
-  "version": "0.1.0",
-  "description": "TypeScript client for the Pipsocket API: REST and WebSocket access to MetaTrader 5 accounts hosted by Pipsocket.",
+  "version": "0.1.1",
+  "description": "[Deprecated: moved to brokersocket] TypeScript client for the Pipsocket API. Install brokersocket instead.",
   "keywords": [
     "pipsocket",
     "trading",
@@ -11,7 +11,7 @@
     "websocket",
     "typescript"
   ],
-  "homepage": "https://pipsocket.com",
+  "homepage": "https://brokersocket.com",
   "bugs": {
     "url": "https://github.com/pipsocket/pipsocket-node/issues"
   },

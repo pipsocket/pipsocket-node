@@ -1,5 +1,11 @@
 # pipsocket
 
+> **Pipsocket has rebranded to [Brokersocket](https://brokersocket.com).**
+> This package (`pipsocket`) is deprecated and no longer maintained. Please migrate to the new official TypeScript SDK, [`brokersocket`](https://www.npmjs.com/package/brokersocket) (`npm install brokersocket`):
+> - Website: https://brokersocket.com
+> - Docs & SDK guide: https://docs.brokersocket.com/sdks
+> - New repository: https://github.com/brokersocket/brokersocket-node
+
 TypeScript client for the Pipsocket API: REST and WebSocket access to MetaTrader 5 accounts hosted by Pipsocket.
 
 > Versions are 0.x for now: until 1.0, a minor release may change this package's API. [CHANGELOG.md](CHANGELOG.md) says what each one changes.
